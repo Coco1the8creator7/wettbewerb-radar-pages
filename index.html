@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Wettbewerb-Radar</title>
+  <link rel="stylesheet" href="./radar.css">
+  <script type="module" src="./radar.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Wettbewerb-Radar</h1>
+      <p id="updated" aria-live="polite"></p>
+    </header>
+    <nav aria-label="Ansicht">
+      <button data-view="all" aria-pressed="true">Aktiv</button>
+      <button data-view="today" aria-pressed="false">Heute neu</button>
+      <button data-view="hidden" aria-pressed="false">Ausgeblendet</button>
+      <button data-view="history" aria-pressed="false">Teilnahmehistorie</button>
+    </nav>
+    <form aria-label="Wettbewerbe filtern">
+      <label>Branche <select id="sector"><option value="">Alle</option></select></label>
+      <label>Plattform <select id="platform"><option value="">Alle</option></select></label>
+      <label>Gewinnwert <select id="value">
+        <option value="">Alle</option><option value="known">Bekannt</option>
+        <option value="1000">Ab CHF 1’000</option><option value="unknown">Unbekannt</option>
+      </select></label>
+      <label>Sortieren <select id="sort">
+        <option value="rank">Priorität &amp; Attraktivität</option><option value="value">Gewinnwert</option>
+        <option value="count">Anzahl Gewinne</option><option value="deadline">Teilnahmeschluss</option>
+        <option value="recent">Neu erfasst</option><option value="title">Titel</option>
+      </select></label>
+    </form>
+    <p id="status" role="status"></p>
+    <div id="results"></div>
+  </main>
+</body>
+</html>

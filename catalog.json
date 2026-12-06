@@ -1,0 +1,62 @@
+{
+  "last_success": "2026-12-06T11:01:50+01:00",
+  "items": [
+    {
+      "organizer": "Lidl Schweiz",
+      "sector": "Detailhandel",
+      "title": "Lidl Weihnachtsgewinnspiel",
+      "prize": "5x 1 Jahr gratis einkaufen (Einkaufsgutscheine im Wert von jeweils CHF 10'000.-)",
+      "value_chf": 10000,
+      "prize_count": 5,
+      "deadline": "2026-12-24T23:59:00+01:00",
+      "conditions": "Eine Gratisteilnahme ist über folgenden Link möglich",
+      "evidence": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in der Schweiz und Fürstentum Liechtenstein.",
+      "evidence_url": "https://www.lidl.ch/c/de-CH/teilnahmebedingungen-weihnachtsgewinnspiel/s10081940",
+      "source_url": "https://www.lidl.ch/c/de-CH/teilnahmebedingungen-weihnachtsgewinnspiel/s10081940",
+      "entry_url": "https://www.lidl.ch/c/de-CH/gratis-teilnahmeformular-weihnachtsgewinnspiel/s10081939",
+      "platform": "Website",
+      "id": "6a3848936a0594e5dff5dc6d",
+      "first_seen": "2026-12-06T10:24:55+01:00",
+      "priority": 1,
+      "score": 67
+    },
+    {
+      "organizer": "Denner",
+      "sector": "Detailhandel",
+      "title": "Denner Speedshopping",
+      "prize": "iPhone 18 Pro - 256 GB, im Wert von CHF 1’199.–",
+      "value_chf": 1199,
+      "prize_count": 1,
+      "deadline": "2026-12-31T23:59:59.999999+01:00",
+      "conditions": "Durch die Online-Registrierung bis zum 31. Dezember 2026 nehmen Sie am Wettbewerb teil.",
+      "evidence": "Teilnahmeberechtigt sind alle Personen mit Wohnsitz in der Schweiz, die das 18.",
+      "evidence_url": "https://www.denner.ch/de/ueber-uns/werbung/showmaster/speedshopping/teilnahmebedingungen",
+      "source_url": "https://www.denner.ch/de/ueber-uns/werbung/showmaster/speedshopping/teilnahmebedingungen",
+      "entry_url": "https://www.denner.ch/de/ueber-uns/werbung/showmaster/speedshopping",
+      "platform": "Website",
+      "id": "aeda428726ba0053ea2bd9f0",
+      "first_seen": "2026-12-06T10:24:55+01:00",
+      "priority": 1,
+      "score": 28.4
+    },
+    {
+      "organizer": "UBS",
+      "sector": "Finanzen & Vorsorge",
+      "title": "UBS Topsy-Adventsgewinnspiel",
+      "prize": "3 × 1 Gutschein vom Onlineshop Galaxus im Wert von je CHF 500",
+      "value_chf": 500,
+      "prize_count": 3,
+      "deadline": "2026-12-31T23:59:59.999999+01:00",
+      "conditions": "Bitte beachten Sie, dass bei Minderjährigen die gesetzliche Vertreterin / der gesetzliche Vertreter die Teilnahmebedingungen anerkennt.",
+      "evidence": "An Verlosungen kann jede in der Schweiz wohnhafte Person teilnehmen, sofern dies nicht ausdrücklich anders angegeben ist.",
+      "evidence_url": "https://www.ubs.com/global/de/legal/country/switzerland/legalnotices/disclaimer-marketing-activities.lightbox.html",
+      "source_url": "https://www.ubs.com/microsites/family/de/topsy/2026/topsy-advent.html",
+      "entry_url": "https://www.ubs.com/microsites/family/de/topsy/2026/topsy-advent.html",
+      "platform": "Website",
+      "id": "e6d7ff3d9fdc5235d3b68e75",
+      "first_seen": "2026-12-06T10:24:55+01:00",
+      "priority": 2,
+      "score": 31
+    }
+  ]
+}
